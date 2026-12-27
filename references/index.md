@@ -30,7 +30,7 @@ Timestamps below record the last indexed content change, not the latest successf
 | [Meal Plans at Edge City India](./newsletter/meal-plans-at-edge-city-india.md) | newsletter | 2026-10-07T14:45:17.000Z | 2026-11-02T19:05:08.213Z | Current source |
 | [Meet the Inflection Fellowship cohort at Edge City India 2026](./newsletter/meet-the-inflection-fellowship-cohort.md) | newsletter | 2026-09-28T15:16:08.000Z | 2026-09-30T21:15:43.517Z | Current source |
 | [Programming Preview for Edge City India](./newsletter/programming-preview-for-edge-city.md) | newsletter | 2026-09-14T14:07:58.000Z | 2026-09-30T21:31:09.778Z | Current source |
-| [Recap: The Inflection Fellowship at Edge City India 2026](./newsletter/recap-the-inflection-fellowship-at.md) | newsletter | 2026-12-01T02:15:39.000Z | 2026-12-01T05:27:06.600Z | Current source |
+| [Recap: The Inflection Fellowship at Edge City India 2026](./newsletter/recap-the-inflection-fellowship-at.md) | newsletter | 2026-12-01T02:15:39.000Z | 2026-12-27T05:40:41.332Z | Current source |
 | [The Community Calendar](./newsletter/the-community-calendar.md) | newsletter | 2026-10-08T09:55:33.000Z | 2026-11-02T19:05:08.213Z | Current source |
 | [The First Three Days at Edge City India](./newsletter/the-first-three-days-at-edge-city.md) | newsletter | 2026-10-09T08:38:38.000Z | 2026-11-02T19:05:08.213Z | Current source |
 | [Announcing the Ground Floor Residency](./newsletter/the-future-arrives-locally.md) | newsletter | — | 2026-12-12T19:13:43.430Z | Current source |
